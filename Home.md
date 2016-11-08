@@ -9,6 +9,8 @@ We build our additional layer using four strucutre:
 - D-Bigram Inverted Index
 - Hit Score Inverted Index
 
+![](https://github.com/aalto1/PredictiveIndex/blob/master/bigramssets_small.png)
+
 
 
 #Elements
